@@ -1,0 +1,33 @@
+{
+  "cli": {
+    "version": ">= 16.10.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "node": "18.18.0"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "node": "18.18.0"
+    },
+    "production": {
+      "autoIncrement": true,
+      "node": "18.18.0"
+    },
+    "apk": {
+      "android": {
+        "buildType": "apk"
+      },
+      "node": "18.18.0"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
